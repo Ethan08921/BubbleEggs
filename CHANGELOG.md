@@ -2,6 +2,15 @@
 
 All notable changes to BubbleEggs will be documented in this file.
 
+## [1.1.4] - 2026-05-11
+
+### Updated
+- Upgraded from **Spigot API 1.21.1** to **Paper API 26.1.2.build.63-stable**
+- Updated Java source/target from 21 to **25**
+- Updated `maven-compiler-plugin` from 3.11.0 to 3.13.0 for Java 25 support
+- Updated `maven-shade-plugin` from 3.5.0 to 3.6.2 for Java 25 class file support
+- Updated `api-version` in `plugin.yml` to `26.1.2`
+
 ## [1.1.3] - 2026-04-17
 
 ### Fixed
